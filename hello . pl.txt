@@ -1,0 +1,1 @@
+main :- wright ("Hello, gnu prolog !"),nl.
